@@ -32,4 +32,3 @@ def test_negative_km():
 def test_negative_miles():
     with pytest.raises(ValueError):
         miles_to_km(-1)
-        
